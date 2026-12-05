@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>The Wild Prapancha</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <link rel="stylesheet" href="TWP.css" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/3d676e21b7.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header class="navbar">
+        <img src="https://user64039.na.imgto.link/public/20261201/82bc870bc28bd402d90a0396-wildlife-emblem-with-the-wildlife-prapancha.avif" class="logo" />
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home" class="sections m-1">Home</a></li>
+                <li><a href="#category" class="sections m-1">Category</a></li>
+                <li><a href="#explore" class="sections m-1">Explore</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="home">
+            <div class="home-content">
+                <p class="home-subtitle">DISCOVER • EXPLORE • PROTECT</p>
+                <h1 class="home-main-head">Explore the <span>Untamed</span> World.</h1>
+                <p class="home-description">
+                    Wildlife Prapancha is a wildlife exploration platform
+                    created to help people discover and learn
+                    about the incredible diversity of species found across our planet. From majestic land animals and
+                    colourful birds to fascinating reptiles, aquatic creatures, insects, rodents, and amphibians,
+                    our platform brings different wildlife categories together in one place.
+                    Explore species, learn about their scientific names, habitats, lifespans, and origins,
+                    and find additional information through trusted resources.
+                    Our goal is to make wildlife knowledge simple, accessible, and
+                    interesting for everyone while creating awareness about
+                    the importance of protecting nature and preserving biodiversity for future generations.
+                </p>
+                <a class="explore-btn" href="#category">Start Exploring →</a>
+            </div>
+        </section>
+        <section id="category" class="category">
+            <div class="category-content">
+                <p class="category-label">EXPLORE THE KINGDOM</p>
+                <h2 class="category-head">Discover Wildlife Categories</h2>
+                <p class="category-description">Explore the incredible diversity of life on our planet.</p>
+            </div>
+            <div class="categories d-flex flex-column justify-content-center align-items-center">
+                <div>
+                    <button class="category-card active" data-category="Animals">
+                        Animals<br />
+                        <i class="fa-solid fa-paw mt-1"></i>
+                    </button>
+
+                    <button class="category-card" data-category="Birds">
+                        Birds<br />
+                        <i class="fa-solid fa-dove mt-1"></i>
+                    </button>
+                </div>
+                <div>
+                    <button class="category-card" data-category="Aquatic Species">
+                        Aquatic Species<br />
+                        <i class="fa-solid fa-fish-fins mt-1"></i>
+                    </button>
+
+                    <button class="category-card" data-category="Reptiles">
+                        Reptiles<br />
+                        <i class="fa-solid fa-dragon mt-1"></i>
+                    </button>
+                </div>
+                <div>
+                    <button class="category-card" data-category="Insects">
+                        Insects<br />
+                        <i class="fa-solid fa-spider mt-1"></i>
+                    </button>
+
+                    <button class="category-card" data-category="Rodents">
+                        Rodents<br />
+                        <i class="fa-solid fa-otter mt-1"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section id="explore" class="explore">
+            <div class="explore-content">
+                <p class="explore-label">WILDLIFE ENCYCLOPEDIA</p>
+                <h2 class="explore-head">Meet the Wild</h2>
+                <p class="explore-description">Discover species from different corners of the world.</p>
+            </div>
+            <div class="search-container">
+                <input class="input mb-3" id="searchInput" type="text" placeholder="Search for species" />
+                <button id="searchButton" class="search-btn mb-3"><i class="fa-solid fa-magnifying-glass mr-1"></i> Search</button>
+            </div>
+
+            <div class="selected-category">
+                <h3 id="selectedCategory">Animals</h3>
+                <p>Discover Specific Category</p>
+            </div>
+
+            <div id="speciesContainer" class="species-container">
+
+            </div>
+
+            <div class="text-center mt-4">
+                <button id="loadMoreBtn" class="load-more-btn">
+                    Load More
+                </button>
+            </div>
+
+        </section>
+    </main>
+    <footer>
+        <h2 class="foot-head"><span class="foot-span">The Wild</span> Prapancha</h2>
+        <p>Discover the beauty. Understand the wild. Protect nature.</p>
+    </footer>
+    <script src="TWP.js"></script>
+</body>
+
+</html>
